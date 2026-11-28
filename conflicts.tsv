@@ -1,0 +1,2 @@
+# Template from METHOD.md step 6. Copyright 2026 Pauhu Ltd, Apache-2.0.
+fact_id	entity	fact	source_a	date_a	value_a	source_b	date_b	value_b	merge_rule

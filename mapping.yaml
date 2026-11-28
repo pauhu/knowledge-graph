@@ -1,0 +1,11 @@
+<!-- Template from METHOD.md step 3. Copyright 2026 Pauhu Ltd, Apache-2.0. -->
+nodes:
+  - type: <node-type>
+    source_table: <table>
+    key: <key-column>
+    properties: [<column>]
+edges:
+  - type: <edge-type>
+    source_table: <table>
+    key: <key-column>
+    properties: []
