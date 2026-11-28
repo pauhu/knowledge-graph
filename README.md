@@ -17,7 +17,7 @@ This repository is a base pack: the open method in [METHOD.md](METHOD.md), plus 
 
 ## Utensils
 
-Empty templates and checks for the files the method names. Every check exits 0 on pass and 1 on fail with one reason line.
+Empty templates and checks for the files the method names. Each check exits 0 when the records it reads are well formed and 1 otherwise. A check proves record format and links, not that the method is complete.
 
 - `inventory.tsv`: one row per source table with database, owner (`open` if none), key and retrieval time.
 - `mapping.yaml`: node and edge types, each naming its source table and key (`extract/TEMPLATE.md` is a note, not checked).
